@@ -1,1 +1,1 @@
-`Welcome to the WANG wiki!`
+Welcome to the WANG wiki!
